@@ -58,7 +58,7 @@ common component
 library
   import: component
   build-depends:
-    base ^>= 4.14 || ^>= 4.15 || ^>= 4.16 || ^>= 4.17 || ^>= 4.18 || ^>= 4.19 || ^>= 4.20 || ^>= 4.21,
+    base ^>= 4.14 || ^>= 4.15 || ^>= 4.16 || ^>= 4.17 || ^>= 4.18 || ^>= 4.19 || ^>= 4.20 || ^>= 4.21 || ^>= 4.22,
     primitive ^>= 0.8 || ^>= 0.9,
     random ^>= 1.2.1 || ^>= 1.3,
   hs-source-dirs: src
@@ -68,7 +68,7 @@ test-suite test
   import: component
   build-depends:
     base,
-    hedgehog ^>= 1.4 || ^>= 1.5 || ^>= 1.6,
+    hedgehog ^>= 1.4 || ^>= 1.5 || ^>= 1.6 || ^>= 1.7,
     list-shuffle,
     random,
   ghc-options: -rtsopts -threaded "-with-rtsopts=-N4"
@@ -83,7 +83,7 @@ benchmark bench
     deepseq ^>= 1.4.6 || ^>= 1.5.0,
     list-shuffle,
     random,
-    tasty-bench ^>= 0.3.5 || ^>= 0.4,
+    tasty-bench ^>= 0.3.5 || ^>= 0.4 || ^>= 0.5,
   ghc-options: "-with-rtsopts=-A32m -T"
   hs-source-dirs: bench
   main-is: Main.hs
